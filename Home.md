@@ -1,10 +1,10 @@
 Welcome to the Supplychain wiki!
 
-Supply Chain & Logistics Domain 📦
+**Supply Chain & Logistics Domain** 📦
 
 Knowledge Guides.
 
-Let us navigate the Supply Chain & Logistics Domain - connecting global operations from procurement to last-mile delivery.
+Let us navigate the **Supply Chain & Logistics Domain** - connecting global operations from procurement to last-mile delivery.
 
 This guide covers:
 
